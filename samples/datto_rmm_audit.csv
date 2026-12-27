@@ -1,0 +1,3 @@
+Hostname,OS Name,OS Version,Processor Name,Total Memory,Hard Drive Size,System Manufacturer,System Model,Service Tag,Primary IP,Domain Name,Last Audit
+LAW-SRV-FILE,Microsoft Windows Server 2016 Datacenter,1607,AMD EPYC 7282,65536 MB,1.92 TB,HPE,ProLiant DL385 Gen10,SN-LAW-100,192.168.10.5,law.local,2026-12-18
+LAW-SRV-DC,Microsoft Windows Server 2022 Standard,20348,AMD EPYC 7282,32768 MB,960 GB,HPE,ProLiant DL385 Gen10,SN-LAW-101,192.168.10.6,law.local,2026-12-18

@@ -1,0 +1,4 @@
+Device Name,Node Class,Operating System,OS Version,Build Number,CPU,Memory,Total Disk,Manufacturer,Model,Serial Number,IP Address,Domain,Last Contact
+ACCT-SRV01,WINDOWS_SERVER,"Windows Server 2016 Standard",1607,14393,Intel Xeon E5-2620 v4,32 GB,480 GB,Dell,PowerEdge R730,SN-ACCT-001,10.10.1.11,acct.local,2026-12-20 09:12
+ACCT-SRV02,WINDOWS_SERVER,"Windows Server 2019 Standard",1809,17763,Intel Xeon Silver 4210,64 GB,960 GB,Dell,PowerEdge R740,SN-ACCT-002,10.10.1.12,acct.local,2026-12-20 09:10
+HR-WIN11,WINDOWS_WORKSTATION,Windows 11 Pro,23H2,22631,Intel Core i7-12700,16 GB,512 GB,Lenovo,ThinkCentre M70q,SN-HR-009,10.10.2.20,acct.local,2026-12-20 09:05
